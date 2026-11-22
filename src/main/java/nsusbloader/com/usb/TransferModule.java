@@ -150,7 +150,7 @@ public abstract class TransferModule {
                     OUT_EP,
                     allocateDirect(message.length).put(message), //.order() is BIG_ENDIAN; Don't .rewind();
                     wBufferTransferred,
-                    1000);
+                    5000);
 
             switch (result) {
                 case LibUsb.SUCCESS:
