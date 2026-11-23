@@ -150,7 +150,7 @@ public abstract class TransferModule {
                     OUT_EP,
                     allocateDirect(message.length).put(message), //.order() is BIG_ENDIAN; Don't .rewind();
                     wBufferTransferred,
-                    5000);
+                    5000);   // Do not set to 1000. It's too small and may cause timeout exceptions
 
             switch (result) {
                 case LibUsb.SUCCESS:
